@@ -1,0 +1,8 @@
+Place your official FluentFlow logo image here named:
+
+  fluentflow-logo.png
+
+Path: d:\Fluentflow_2.0\public\fluentflow-logo.png
+
+The BrandLogo component and index.html favicon automatically load /fluentflow-logo.png
+without distorting or recreating the artwork.
